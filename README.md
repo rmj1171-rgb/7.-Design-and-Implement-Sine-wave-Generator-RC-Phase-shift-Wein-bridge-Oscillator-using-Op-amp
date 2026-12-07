@@ -63,13 +63,21 @@ Rf = 15K *2=30KΩ
 3.	Measure the output wave frequency and amplitude.
 
 
+  
+  **RC PHASE SHIFT:**
   **CIRCUIT DIAGRAM**
-
-
   **MODEL GRAPH:**
-
-
   **TABULATION:**
+  **WEIN BRIDGE:**
+  **CIRCUIT DIAGRAM**
+  **MODEL GRAPH:**
+  **TABULATION:**
+
+  
+
+
+  **LTSPICE SIMULATION ND WAVE FORM:**
+  
  
 
 
