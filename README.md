@@ -66,19 +66,49 @@ Rf = 15K *2=30KΩ
   
   **RC PHASE SHIFT:**
   **CIRCUIT DIAGRAM**
+  <img width="1280" height="656" alt="089617ca-c96f-4a3b-9f86-028c8108b639" src="https://github.com/user-attachments/assets/5388b581-aa3d-4e17-afac-b9884152dbda" />
+
   **MODEL GRAPH:**
+  <img width="1280" height="682" alt="af5c9658-a9da-43e8-8ab4-1a777be5b571" src="https://github.com/user-attachments/assets/71be50df-511e-4ff3-b334-9f6b795f5246" />
+
   **TABULATION:**
+  <img width="1280" height="523" alt="fa2d0e55-d20a-4d7a-bef1-c01ce0168a77" src="https://github.com/user-attachments/assets/732d50ef-4c71-4cf1-bff0-2283f2922bc5" />
+
+  **GRAPH:**
+  <img width="1059" height="484" alt="0410073c-34d2-4b30-80cf-bdecd821db6a" src="https://github.com/user-attachments/assets/105e68c0-832c-45ee-a14b-e89e7930082c" />
+
   **WEIN BRIDGE:**
   **CIRCUIT DIAGRAM**
+  <img width="1280" height="1014" alt="27bb991f-2ff9-4052-bbf3-7720a925baa0" src="https://github.com/user-attachments/assets/5172dcd1-3d2b-4a45-9dd9-c32847000375" />
+
   **MODEL GRAPH:**
+  <img width="1126" height="535" alt="55d7e919-168a-41fc-99b0-550e9943a098" src="https://github.com/user-attachments/assets/1f6c830b-ec31-4078-9593-f35cbc404c4f" />
+
   **TABULATION:**
+  <img width="1280" height="598" alt="03fa3479-0f1e-4aaf-b20d-ffa7d5104432" src="https://github.com/user-attachments/assets/22267403-f083-4c57-aa35-13fc48cdae95" />
+  **GRAPH:**
+  <img width="1280" height="810" alt="e06f99f2-0eb3-4032-9159-5767bab2f744" src="https://github.com/user-attachments/assets/02a091ee-448f-4714-a66b-451541eeaf44" />
+
+  **CALCULATION:**
+  
+  <img width="698" height="1280" alt="00abe548-d4ac-4445-8500-3870a3e078eb" src="https://github.com/user-attachments/assets/ddab223c-000f-40e8-bf67-d2b0e8c506c0" />
 
   
+
 
 
   **LTSPICE SIMULATION ND WAVE FORM:**
   
- 
+  **RC-SHIFT::**
+  
+  <img width="447" height="552" alt="28e61613-93bf-4660-9ab5-10ec71a69cf6" src="https://github.com/user-attachments/assets/a31ca938-7c4e-4c6d-ae8b-c37c8967f096" />
+  <img width="567" height="746" alt="6b859482-7202-41da-a055-7852896ae92d" src="https://github.com/user-attachments/assets/b1125dce-0766-4487-abc5-f13d55940a18" />
+
+  **WEIN-BRIDGE:**
+  
+  <img width="590" height="637" alt="9a769d17-71b2-4ff2-b0fd-284c481a00d3" src="https://github.com/user-attachments/assets/6c818422-2b31-4aa8-a31c-a6fe7ac7a505" />
+  <img width="491" height="635" alt="b2aaec50-cdd6-48c4-a09b-de0cbd35c075" src="https://github.com/user-attachments/assets/ad40e615-5ba3-404f-8eeb-10ff7a5836df" />
+
 
 
 
